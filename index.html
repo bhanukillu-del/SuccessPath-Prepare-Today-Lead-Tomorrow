@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0d0e1c" />
+  <title>SuccessPath – Prepare Today, Lead Tomorrow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=11" />
+</head>
+<body>
+  <header class="horizontal-nav-banner" id="topNav">
+    <div class="hnav-top">
+      <a class="brand hnav-brand" href="#home" aria-label="SuccessPath home">
+        <span class="brand-mark">S</span>
+        <span>Success<span class="brand-light">Path</span><small class="brand-sub">PREPARE TODAY, LEAD TOMORROW</small></span>
+      </a>
+      <div class="nav-ticker"><span class="live-dot"></span> <span id="navTickerText">All Competitive Exams (AP Police, SSC, RRB, Groups, Banking) · 61 Concepts &amp; Videos</span></div>
+      <div class="top-actions">
+        <div class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search 61 topics, videos..." aria-label="Search topics and tests"><kbd>⌘ K</kbd></div>
+        <div class="exam-dropdown-wrap">
+          <button class="exam-select hnav-exam" id="examSelect" type="button" aria-expanded="false" aria-controls="examMenu" title="Choose any competitive exam">
+            <span class="exam-badge">✦</span>
+            <span><b id="examTitle">All Competitive Exams</b><small id="examSub">Choose exam &amp; syllabus</small></span>
+            <span class="chevron">⌄</span>
+          </button>
+          <div class="exam-menu" id="examMenu" hidden>
+            <button type="button" class="exam-menu-item active" data-exam="all"><b>All Competitive Exams</b><small>9 Subjects · 61 Topics</small></button>
+            <button type="button" class="exam-menu-item" data-exam="group2"><b>APPSC / TSPSC Group 2</b><small>Prelims &amp; Mains Syllabus</small></button>
+            <button type="button" class="exam-menu-item" data-exam="police"><b>AP Police (SI &amp; Constable)</b><small>Prelims, Mains &amp; PET</small></button>
+            <button type="button" class="exam-menu-item" data-exam="ssc"><b>SSC (CGL / CHSL / GD)</b><small>Tier-I &amp; Tier-II Syllabus</small></button>
+            <button type="button" class="exam-menu-item" data-exam="rrb"><b>RRB (NTPC / Group D)</b><small>CBT-1 &amp; CBT-2 Syllabus</small></button>
+            <button type="button" class="exam-menu-item" data-exam="banking"><b>Banking (IBPS / SBI)</b><small>Prelims &amp; Mains Syllabus</small></button>
+            <button type="button" class="exam-menu-item" data-exam="upsc"><b>UPSC Civil Services</b><small>Prelims GS &amp; CSAT</small></button>
+          </div>
+        </div>
+        <button class="date-chip top-date" type="button">▦ <span id="todayDate"></span></button>
+        <button class="icon-button" id="notifyBtn" aria-label="Notifications">🔔<i></i></button>
+        <div class="top-avatar">S</div>
+      </div>
+    </div>
+    <nav class="hnav-links" aria-label="Main navigation">
+      <a class="nav-link active" href="#home">
+        <span class="nav-icon">⌂</span>
+        <span class="nav-text"><b>Overview</b></span>
+        <span class="nav-badge live">LIVE</span>
+      </a>
+      <a class="nav-link" href="#practice">
+        <span class="nav-icon">▤</span>
+        <span class="nav-text"><b>Practice tests</b></span>
+        <span class="nav-badge">12</span>
+      </a>
+      <a class="nav-link" href="#learning">
+        <span class="nav-icon">◫</span>
+        <span class="nav-text"><b>Concepts &amp; videos</b></span>
+        <span class="nav-badge accent">61</span>
+      </a>
+      <a class="nav-link" href="#progress">
+        <span class="nav-icon">↗</span>
+        <span class="nav-text"><b>My progress</b></span>
+        <span class="nav-badge">76%</span>
+      </a>
+      <a class="nav-link" href="#subjects">
+        <span class="nav-icon">✦</span>
+        <span class="nav-text"><b>All subjects</b></span>
+        <span class="nav-badge">09</span>
+      </a>
+      <span class="hnav-breadcrumb">SuccessPath / <b id="activeSectionLabel">Overview</b></span>
+    </nav>
+  </header>
+
+  <main class="main-content" id="home">
+
+    <section class="hero-card">
+      <div class="hero-content">
+        <div class="hero-kicker"><span class="live-dot"></span> <span id="heroExamBadge">ALL COMPETITIVE EXAMS · AP POLICE · SSC · RRB · GROUPS · BANKING</span></div>
+        <h1>SuccessPath – <em>Prepare Today, Lead Tomorrow</em> <span class="wave">✦</span></h1>
+        <p>One unified platform for <b>All Competitive Exams</b> — master all 9 subjects with 61 structured concepts, formulas, and curated video lessons.</p>
+        <div class="hero-actions">
+          <button type="button" class="hero-button" id="heroQuickStart">Start daily practice <span>→</span></button>
+          <a href="#examSyllabusSection" class="hero-button-ghost">View Exam Syllabus <span>📋</span></a>
+        </div>
+        <div class="hero-quick-pills">
+          <button type="button" class="hero-pill" data-jump="arithmetic">Arithmetic (13)</button>
+          <button type="button" class="hero-pill" data-jump="reasoning">Reasoning (8)</button>
+          <button type="button" class="hero-pill" data-jump="polity">Polity (6)</button>
+          <button type="button" class="hero-pill" data-jump="current-affairs">Current Affairs (5)</button>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-glass-card">
+          <div class="hero-ring-wrap">
+            <div class="hero-ring"><span>76<small>%</small></span></div>
+            <div>
+              <small class="hero-meta-label">READINESS SCORE</small>
+              <b>On Track for Target</b>
+              <small class="hero-meta-sub">+5% vs last week</small>
+            </div>
+          </div>
+          <div class="hero-metrics-row">
+            <div class="hero-metric"><b>07d</b><small>Streak</small></div>
+            <div class="hero-metric"><b>61</b><small>Concepts</small></div>
+            <div class="hero-metric"><b>09</b><small>Subjects</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-grid" id="progress"><article class="stat-card"><div class="stat-top"><span class="stat-title">Study time</span><span class="stat-symbol purple">◷</span></div><div class="stat-value">12.5 <small>hrs</small></div><div class="stat-note"><span class="up">↗ 18%</span> <span>vs. last week</span></div><div class="mini-bars" aria-label="Study time chart"><i style="height:34%"></i><i style="height:49%"></i><i style="height:40%"></i><i style="height:64%"></i><i style="height:52%"></i><i style="height:83%"></i><i class="bar-active" style="height:72%"></i></div></article>
+      <article class="stat-card"><div class="stat-top"><span class="stat-title">Questions solved</span><span class="stat-symbol orange">✓</span></div><div class="stat-value">248 <small>questions</small></div><div class="stat-note"><span class="up">↗ 12%</span> <span>vs. last week</span></div><div class="progress-line"><span style="width:68%"></span></div><div class="progress-caption"><span>Weekly goal</span><b>248 / 360</b></div></article>
+      <article class="stat-card"><div class="stat-top"><span class="stat-title">Average accuracy</span><span class="stat-symbol green">◎</span></div><div class="stat-value">76<small>%</small></div><div class="stat-note"><span class="up">↗ 5%</span> <span>vs. last week</span></div><div class="accuracy-wrap"><div class="accuracy-ring"><span>76<small>%</small></span></div><div class="accuracy-copy"><b>Good progress!</b><small>Keep practicing to<br>reach your target.</small></div></div></article></section>
+
+    <section class="content-grid"><div class="panel practice-panel" id="practice"><div class="section-head"><div><h3>Pick up where you left off</h3><p>Keep your momentum going</p></div><a href="#subjects" class="text-link">View all <span>→</span></a></div><div class="course-row"><div class="course-icon math">√</div><div class="course-info"><div class="course-meta"><span>QUANTITATIVE APTITUDE</span><span>12 lessons</span></div><h4>Percentage & Profit, Loss</h4><div class="course-progress"><span style="width:65%"></span></div><small>8 of 12 lessons completed</small></div><button class="circle-arrow" aria-label="Continue Percentage and Profit Loss">→</button></div><div class="course-row"><div class="course-icon gk">✧</div><div class="course-info"><div class="course-meta"><span>GENERAL KNOWLEDGE</span><span>10 lessons</span></div><h4>Indian Constitution Basics</h4><div class="course-progress"><span class="progress-blue" style="width:30%"></span></div><small>3 of 10 lessons completed</small></div><button class="circle-arrow" aria-label="Continue Indian Constitution Basics">→</button></div><div class="course-row"><div class="course-icon reason">◇</div><div class="course-info"><div class="course-meta"><span>REASONING</span><span>8 lessons</span></div><h4>Series & Pattern Recognition</h4><div class="course-progress"><span class="progress-green" style="width:12%"></span></div><small>1 of 8 lessons completed</small></div><button class="circle-arrow" aria-label="Continue Series and Pattern Recognition">→</button></div></div>
+      <div class="right-column"><div class="panel test-panel"><div class="section-head"><div><h3>Quick practice</h3><p>Test what you know</p></div><span class="tiny-tag">DAILY</span></div><div class="test-card"><div class="test-icon">✎</div><div><b>Daily 10 questions</b><small>Mixed subjects · 10 min</small></div><button class="play-button" id="startQuiz" aria-label="Start quick practice">→</button></div><div class="test-card"><div class="test-icon test-icon-alt">◷</div><div><b>Weekly mock test</b><small>Full syllabus · 60 min</small></div><button class="play-button" id="startMock" aria-label="Start weekly mock test">→</button></div><a class="all-tests" href="#practice">Explore all tests <span>→</span></a></div>
+      <div class="panel tip-panel"><div class="tip-head"><span>✦</span> STUDY TIP</div><p>Try the <b>Pomodoro technique</b>: focus for 25 minutes, then take a 5-minute break.</p><div class="tip-footer"><span>Build a steady routine</span><span>↗</span></div></div></div></section>
+
+    <section class="panel syllabus-panel" id="examSyllabusSection">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">ALL COMPETITIVE EXAMS</div>
+          <h3 id="syllabusHeading">Select an exam to view its full syllabus</h3>
+          <p id="syllabusSub">Click Group 2, AP Police, SSC, RRB, Banking, or UPSC to open its exact syllabus &amp; matching lessons</p>
+        </div>
+        <span class="tiny-tag" id="syllabusTag">7 EXAMS</span>
+      </div>
+      <div class="exam-tabs-row" id="examTabsRow" role="tablist" aria-label="Competitive exams">
+        <button type="button" class="exam-tab active" data-exam="all">All Exams</button>
+        <button type="button" class="exam-tab" data-exam="group2">Group 2 (APPSC/TSPSC)</button>
+        <button type="button" class="exam-tab" data-exam="police">AP Police (SI &amp; Constable)</button>
+        <button type="button" class="exam-tab" data-exam="ssc">SSC (CGL/CHSL/GD)</button>
+        <button type="button" class="exam-tab" data-exam="rrb">RRB (NTPC/Group D)</button>
+        <button type="button" class="exam-tab" data-exam="banking">Banking (IBPS/SBI)</button>
+        <button type="button" class="exam-tab" data-exam="upsc">UPSC Prelims</button>
+      </div>
+      <div class="syllabus-grid" id="syllabusGrid"></div>
+    </section>
+
+    <section class="panel subjects-panel" id="subjects"><div class="section-head"><div><h3>Your subjects</h3><p>Choose a subject to explore concepts and video lessons</p></div><a href="#learning" class="text-link" id="viewAllSubjects">All subjects <span>→</span></a></div><div class="subjects-grid"><button class="subject-card" data-subject="Arithmetic"><span class="subject-icon math">√</span><span><b>Arithmetic</b><small>13 topics · 13 videos</small></span><span class="subject-arrow">↗</span></button><button class="subject-card" data-subject="Reasoning"><span class="subject-icon reason">◇</span><span><b>Reasoning</b><small>8 topics · 8 videos</small></span><span class="subject-arrow">↗</span></button><button class="subject-card" data-subject="English"><span class="subject-icon eng">Aa</span><span><b>English</b><small>7 topics · 7 videos</small></span><span class="subject-arrow">↗</span></button><button class="subject-card" data-subject="History"><span class="subject-icon hist">🏛</span><span><b>History</b><small>6 topics · 6 videos</small></span><span class="subject-arrow">↗</span></button><button class="subject-card" data-subject="Polity"><span class="subject-icon gk">§</span><span><b>Polity</b><small>6 topics · 6 videos</small></span><span class="subject-arrow">↗</span></button><button class="subject-card" data-subject="Economy"><span class="subject-icon econ">₹</span><span><b>Economy</b><small>5 topics · 5 videos</small></span><span class="subject-arrow">↗</span></button><button class="subject-card" data-subject="Geography"><span class="subject-icon geo">🌍</span><span><b>Geography</b><small>6 topics · 6 videos</small></span><span class="subject-arrow">↗</span></button><button class="subject-card" data-subject="Current Affairs"><span class="subject-icon ca">★</span><span><b>Current Affairs</b><small>5 topics · 5 videos</small></span><span class="subject-arrow">↗</span></button><button class="subject-card" data-subject="General Science"><span class="subject-icon science">⚗</span><span><b>General Science</b><small>5 topics · 5 videos</small></span><span class="subject-arrow">↗</span></button></div></section>
+
+    <section class="learning-grid" id="learning">
+      <div class="panel concepts-panel">
+        <div class="section-head"><div><div class="eyebrow">LEARN THE BASICS</div><h3>Concepts to know</h3><p>Quick notes for all competitive exam subjects</p></div><span class="tiny-tag" id="conceptCount">61 CONCEPTS</span></div>
+        <div class="learning-filters" role="tablist" aria-label="Filter by subject">
+          <button class="filter-pill active" data-filter="all" type="button">All</button>
+          <button class="filter-pill" data-filter="arithmetic" type="button">Arithmetic</button>
+          <button class="filter-pill" data-filter="reasoning" type="button">Reasoning</button>
+          <button class="filter-pill" data-filter="english" type="button">English</button>
+          <button class="filter-pill" data-filter="history" type="button">History</button>
+          <button class="filter-pill" data-filter="polity" type="button">Polity</button>
+          <button class="filter-pill" data-filter="economy" type="button">Economy</button>
+          <button class="filter-pill" data-filter="geography" type="button">Geography</button>
+          <button class="filter-pill" data-filter="current-affairs" type="button">Current Affairs</button>
+          <button class="filter-pill" data-filter="general-science" type="button">General Science</button>
+        </div>
+        <div class="learning-scroll" id="conceptsList"></div>
+      </div>
+      <div class="panel videos-panel" id="videos">
+        <div class="section-head"><div><div class="eyebrow">WATCH &amp; UNDERSTAND</div><h3>Video lessons</h3><p>Open a lesson search on YouTube</p></div><span class="video-mark">▶</span></div>
+        <div class="learning-scroll" id="videosList"></div>
+        <p class="video-note">Choose a video from the results. Videos are hosted by their creators on YouTube.</p>
+      </div>
+    </section>
+    <footer>Keep showing up. Your future self will thank you. <span>Made for your next big step&nbsp; ✦</span></footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="quizModal" aria-hidden="true"><div class="quiz-modal" role="dialog" aria-modal="true" aria-labelledby="quizTitle"><button class="modal-close" id="closeModal" aria-label="Close">×</button><div class="modal-icon">✎</div><div class="eyebrow">READY WHEN YOU ARE</div><h2 id="quizTitle">Quick practice</h2><p id="quizDescription">10 mixed questions to warm up your exam skills.</p><div class="quiz-details"><span>◷ &nbsp;10 minutes</span><span>✦ &nbsp;Mixed subjects</span></div><button class="hero-button modal-start" id="beginQuiz">Let's begin <span>→</span></button><small class="demo-note">Practice mode preview · Questions coming soon</small></div></div>
+  <script src="script.js?v=11"></script>
+</body>
+</html>
